@@ -1,0 +1,4 @@
+v1
+{"path":"file:///C:/Users/dinos/OneDrive/Desktop/College/8th%20Semester/DS%202002%20-%20Data%20Science%20Systems/Project%202/spark-warehouse/adventureworks_dlh.db/fact_sales_order_detail/bronze/part-00000-fe9e6f55-a25e-4999-ab0f-5cbb621489e8-c000.snappy.parquet","timestamp":1778279515051,"batchId":0}
+{"path":"file:///C:/Users/dinos/OneDrive/Desktop/College/8th%20Semester/DS%202002%20-%20Data%20Science%20Systems/Project%202/spark-warehouse/adventureworks_dlh.db/fact_sales_order_detail/bronze/part-00000-0bb9ba5a-1c19-401f-88ab-a984f282d405-c000.snappy.parquet","timestamp":1778279516838,"batchId":0}
+{"path":"file:///C:/Users/dinos/OneDrive/Desktop/College/8th%20Semester/DS%202002%20-%20Data%20Science%20Systems/Project%202/spark-warehouse/adventureworks_dlh.db/fact_sales_order_detail/bronze/part-00000-7f7fc5d8-5c02-4bb3-acbc-8cc60a3d6595-c000.snappy.parquet","timestamp":1778279518461,"batchId":0}

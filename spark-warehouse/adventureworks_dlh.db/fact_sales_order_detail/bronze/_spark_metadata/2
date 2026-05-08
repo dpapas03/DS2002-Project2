@@ -1,0 +1,2 @@
+v1
+{"path":"file:///C:/Users/dinos/OneDrive/Desktop/College/8th%20Semester/DS%202002%20-%20Data%20Science%20Systems/Project%202/spark-warehouse/adventureworks_dlh.db/fact_sales_order_detail/bronze/part-00000-7f7fc5d8-5c02-4bb3-acbc-8cc60a3d6595-c000.snappy.parquet","size":429145,"isDir":false,"modificationTime":1778279518461,"blockReplication":1,"blockSize":33554432,"action":"add"}

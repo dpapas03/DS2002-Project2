@@ -1,0 +1,1192 @@
+[
+  {
+    "CountryRegionCode": "AD",
+    "Name": "Andorra",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AE",
+    "Name": "United Arab Emirates",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AF",
+    "Name": "Afghanistan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AG",
+    "Name": "Antigua and Barbuda",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AI",
+    "Name": "Anguilla",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AL",
+    "Name": "Albania",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AM",
+    "Name": "Armenia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AN",
+    "Name": "Netherlands Antilles",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AO",
+    "Name": "Angola",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AQ",
+    "Name": "Antarctica",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AR",
+    "Name": "Argentina",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AS",
+    "Name": "American Samoa",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AT",
+    "Name": "Austria",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AU",
+    "Name": "Australia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AW",
+    "Name": "Aruba",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "AZ",
+    "Name": "Azerbaijan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BA",
+    "Name": "Bosnia and Herzegovina",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BB",
+    "Name": "Barbados",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BD",
+    "Name": "Bangladesh",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BE",
+    "Name": "Belgium",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BF",
+    "Name": "Burkina Faso",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BG",
+    "Name": "Bulgaria",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BH",
+    "Name": "Bahrain",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BI",
+    "Name": "Burundi",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BJ",
+    "Name": "Benin",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BM",
+    "Name": "Bermuda",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BN",
+    "Name": "Brunei",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BO",
+    "Name": "Bolivia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BR",
+    "Name": "Brazil",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BS",
+    "Name": "Bahamas, The",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BT",
+    "Name": "Bhutan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BV",
+    "Name": "Bouvet Island",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BW",
+    "Name": "Botswana",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BY",
+    "Name": "Belarus",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "BZ",
+    "Name": "Belize",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CA",
+    "Name": "Canada",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CC",
+    "Name": "Cocos (Keeling) Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CD",
+    "Name": "Congo (DRC)",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CF",
+    "Name": "Central African Republic",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CG",
+    "Name": "Congo",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CH",
+    "Name": "Switzerland",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CI",
+    "Name": "C\u00f4te d'Ivoire",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CK",
+    "Name": "Cook Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CL",
+    "Name": "Chile",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CM",
+    "Name": "Cameroon",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CN",
+    "Name": "China",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CO",
+    "Name": "Colombia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CR",
+    "Name": "Costa Rica",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CS",
+    "Name": "Serbia and Montenegro",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CU",
+    "Name": "Cuba",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CV",
+    "Name": "Cape Verde",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CX",
+    "Name": "Christmas Island",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CY",
+    "Name": "Cyprus",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "CZ",
+    "Name": "Czech Republic",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "DE",
+    "Name": "Germany",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "DJ",
+    "Name": "Djibouti",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "DK",
+    "Name": "Denmark",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "DM",
+    "Name": "Dominica",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "DO",
+    "Name": "Dominican Republic",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "DZ",
+    "Name": "Algeria",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "EC",
+    "Name": "Ecuador",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "EE",
+    "Name": "Estonia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "EG",
+    "Name": "Egypt",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ER",
+    "Name": "Eritrea",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ES",
+    "Name": "Spain",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ET",
+    "Name": "Ethiopia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "FI",
+    "Name": "Finland",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "FJ",
+    "Name": "Fiji Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "FK",
+    "Name": "Falkland Islands (Islas Malvinas)",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "FM",
+    "Name": "Micronesia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "FO",
+    "Name": "Faroe Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "FR",
+    "Name": "France",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GA",
+    "Name": "Gabon",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GB",
+    "Name": "United Kingdom",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GD",
+    "Name": "Grenada",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GE",
+    "Name": "Georgia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GF",
+    "Name": "French Guiana",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GH",
+    "Name": "Ghana",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GI",
+    "Name": "Gibraltar",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GL",
+    "Name": "Greenland",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GM",
+    "Name": "Gambia, The",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GN",
+    "Name": "Guinea",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GP",
+    "Name": "Guadeloupe",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GQ",
+    "Name": "Equatorial Guinea",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GR",
+    "Name": "Greece",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GS",
+    "Name": "South Georgia and the South Sandwich Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GT",
+    "Name": "Guatemala",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GU",
+    "Name": "Guam",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GW",
+    "Name": "Guinea-Bissau",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "GY",
+    "Name": "Guyana",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "HK",
+    "Name": "Hong Kong SAR",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "HM",
+    "Name": "Heard Island and McDonald Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "HN",
+    "Name": "Honduras",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "HR",
+    "Name": "Croatia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "HT",
+    "Name": "Haiti",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "HU",
+    "Name": "Hungary",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ID",
+    "Name": "Indonesia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IE",
+    "Name": "Ireland",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IL",
+    "Name": "Israel",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IN",
+    "Name": "India",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IO",
+    "Name": "British Indian Ocean Territory",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IQ",
+    "Name": "Iraq",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IR",
+    "Name": "Iran",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IS",
+    "Name": "Iceland",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "IT",
+    "Name": "Italy",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "JM",
+    "Name": "Jamaica",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "JO",
+    "Name": "Jordan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "JP",
+    "Name": "Japan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KE",
+    "Name": "Kenya",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KG",
+    "Name": "Kyrgyzstan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KH",
+    "Name": "Cambodia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KI",
+    "Name": "Kiribati",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KM",
+    "Name": "Comoros",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KN",
+    "Name": "Saint Kitts and Nevis",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KP",
+    "Name": "North Korea",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KR",
+    "Name": "Korea",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KW",
+    "Name": "Kuwait",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KY",
+    "Name": "Cayman Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "KZ",
+    "Name": "Kazakhstan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LA",
+    "Name": "Laos",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LB",
+    "Name": "Lebanon",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LC",
+    "Name": "Saint Lucia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LI",
+    "Name": "Liechtenstein",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LK",
+    "Name": "Sri Lanka",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LR",
+    "Name": "Liberia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LS",
+    "Name": "Lesotho",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LT",
+    "Name": "Lithuania",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LU",
+    "Name": "Luxembourg",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LV",
+    "Name": "Latvia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "LY",
+    "Name": "Libya",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MA",
+    "Name": "Morocco",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MC",
+    "Name": "Monaco",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MD",
+    "Name": "Moldova",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MG",
+    "Name": "Madagascar",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MH",
+    "Name": "Marshall Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MK",
+    "Name": "Macedonia, Former Yugoslav Republic of",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ML",
+    "Name": "Mali",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MM",
+    "Name": "Myanmar",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MN",
+    "Name": "Mongolia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MO",
+    "Name": "Macao SAR",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MP",
+    "Name": "Northern Mariana Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MQ",
+    "Name": "Martinique",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MR",
+    "Name": "Mauritania",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MS",
+    "Name": "Montserrat",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MT",
+    "Name": "Malta",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MU",
+    "Name": "Mauritius",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MV",
+    "Name": "Maldives",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MW",
+    "Name": "Malawi",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MX",
+    "Name": "Mexico",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MY",
+    "Name": "Malaysia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "MZ",
+    "Name": "Mozambique",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NA",
+    "Name": "Namibia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NC",
+    "Name": "New Caledonia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NE",
+    "Name": "Niger",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NF",
+    "Name": "Norfolk Island",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NG",
+    "Name": "Nigeria",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NI",
+    "Name": "Nicaragua",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NL",
+    "Name": "Netherlands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NO",
+    "Name": "Norway",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NP",
+    "Name": "Nepal",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NR",
+    "Name": "Nauru",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NU",
+    "Name": "Niue",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "NZ",
+    "Name": "New Zealand",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "OM",
+    "Name": "Oman",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PA",
+    "Name": "Panama",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PE",
+    "Name": "Peru",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PF",
+    "Name": "French Polynesia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PG",
+    "Name": "Papua New Guinea",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PH",
+    "Name": "Philippines",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PK",
+    "Name": "Pakistan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PL",
+    "Name": "Poland",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PM",
+    "Name": "Saint Pierre and Miquelon",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PN",
+    "Name": "Pitcairn Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PR",
+    "Name": "Puerto Rico",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PS",
+    "Name": "Palestinian Authority",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PT",
+    "Name": "Portugal",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PW",
+    "Name": "Palau",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "PY",
+    "Name": "Paraguay",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "QA",
+    "Name": "Qatar",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "RE",
+    "Name": "R\u00e9union",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "RO",
+    "Name": "Romania",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "RU",
+    "Name": "Russia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "RW",
+    "Name": "Rwanda",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SA",
+    "Name": "Saudi Arabia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SB",
+    "Name": "Solomon Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SC",
+    "Name": "Seychelles",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SD",
+    "Name": "Sudan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SE",
+    "Name": "Sweden",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SG",
+    "Name": "Singapore",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SH",
+    "Name": "Saint Helena",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SI",
+    "Name": "Slovenia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SJ",
+    "Name": "Svalbard and Jan Mayen",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SK",
+    "Name": "Slovakia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SL",
+    "Name": "Sierra Leone",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SM",
+    "Name": "San Marino",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SN",
+    "Name": "Senegal",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SO",
+    "Name": "Somalia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SR",
+    "Name": "Suriname",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ST",
+    "Name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SV",
+    "Name": "El Salvador",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SY",
+    "Name": "Syria",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "SZ",
+    "Name": "Swaziland",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TC",
+    "Name": "Turks and Caicos Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TD",
+    "Name": "Chad",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TF",
+    "Name": "French Southern and Antarctic Lands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TG",
+    "Name": "Togo",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TH",
+    "Name": "Thailand",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TJ",
+    "Name": "Tajikistan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TK",
+    "Name": "Tokelau",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TL",
+    "Name": "Timor-Leste",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TM",
+    "Name": "Turkmenistan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TN",
+    "Name": "Tunisia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TO",
+    "Name": "Tonga",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TR",
+    "Name": "Turkey",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TT",
+    "Name": "Trinidad and Tobago",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TV",
+    "Name": "Tuvalu",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TW",
+    "Name": "Taiwan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "TZ",
+    "Name": "Tanzania",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "UA",
+    "Name": "Ukraine",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "UG",
+    "Name": "Uganda",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "UM",
+    "Name": "U.S. Minor Outlying Islands",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "US",
+    "Name": "United States",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "UY",
+    "Name": "Uruguay",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "UZ",
+    "Name": "Uzbekistan",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "VA",
+    "Name": "Vatican City",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "VC",
+    "Name": "Saint Vincent and the Grenadine",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "VE",
+    "Name": "Venezuela",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "VG",
+    "Name": "Virgin Islands, British",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "VI",
+    "Name": "Virgin Islands, U.S.",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "VN",
+    "Name": "Vietnam",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "VU",
+    "Name": "Vanuatu",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "WF",
+    "Name": "Wallis and Futuna",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "WS",
+    "Name": "Samoa",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "YE",
+    "Name": "Yemen",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "YT",
+    "Name": "Mayotte",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ZA",
+    "Name": "South Africa",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ZM",
+    "Name": "Zambia",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  },
+  {
+    "CountryRegionCode": "ZW",
+    "Name": "Zimbabwe",
+    "ModifiedDate": "1998-06-01 00:00:00"
+  }
+]
